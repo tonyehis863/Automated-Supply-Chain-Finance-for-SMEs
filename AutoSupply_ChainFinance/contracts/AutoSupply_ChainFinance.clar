@@ -281,7 +281,6 @@
         (ok true)
     )
 )
-
 (define-public (mark-invoice-defaulted (invoice-id uint))
     (let
         (
