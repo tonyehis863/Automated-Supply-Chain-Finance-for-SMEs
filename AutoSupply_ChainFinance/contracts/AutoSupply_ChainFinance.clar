@@ -322,7 +322,6 @@
         )
     )
 )
-
 ;; Emergency function
 (define-public (withdraw-platform-earnings)
     (let
