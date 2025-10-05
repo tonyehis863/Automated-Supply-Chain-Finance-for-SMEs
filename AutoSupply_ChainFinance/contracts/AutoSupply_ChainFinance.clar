@@ -307,7 +307,6 @@
         (ok true)
     )
 )
-
 ;; Helper function to get reputation score
 (define-read-only (get-supplier-reputation (supplier principal))
     (let
