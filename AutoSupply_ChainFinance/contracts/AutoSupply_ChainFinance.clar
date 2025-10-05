@@ -187,7 +187,6 @@
         (ok invoice-id)
     )
 )
-
 (define-public (fund-invoice (invoice-id uint))
     (let
         (
