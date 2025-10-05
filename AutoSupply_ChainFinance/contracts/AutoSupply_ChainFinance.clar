@@ -236,7 +236,6 @@
         (ok true)
     )
 )
-
 (define-public (pay-invoice (invoice-id uint))
     (let
         (
